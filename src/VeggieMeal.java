@@ -16,4 +16,10 @@ public class VeggieMeal extends Meal{
     public void setMeatSubstitute(boolean meatSubstitute) {
         this.meatSubstitute = meatSubstitute;
     }
+
+   @Override
+    public void setPrice( double price ){
+        price *=2;
+        super.setPrice(price);
+    }
 }

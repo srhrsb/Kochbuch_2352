@@ -15,6 +15,28 @@ public class Main {
         Meal meal = new Meal(4.50, ingredients,
                 "Alles mischen und kochen", "Wurstsuppe");
 
+        //Aufgabe 5
+        ArrayList<String> ingredients2 = new ArrayList<>();
+        ingredients2.add("Kartoffeln");
+        ingredients2.add("Wasser");
+
+        VeggieMeal veggieMeal = new VeggieMeal(4, ingredients2,
+                "Alles mischen und kochen", "Kartoffelsuppe", false );
+
+        System.out.println(veggieMeal.getPrice()); //4
+
+        veggieMeal.setPrice(4);
+        System.out.println(veggieMeal.getPrice()); //8
+
+        //Aufgabe 6
+        ArrayList<Meal> mealList = new ArrayList<>();
+        mealList.add(meal);
+        mealList.add(veggieMeal);
+
+        for( Meal m : mealList ){
+            System.out.println( m.getName() );
+        }
+
 
 
 
